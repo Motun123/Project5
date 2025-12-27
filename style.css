@@ -1,0 +1,315 @@
+body{
+background-color: black;
+color: white;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+font-size: 12px;
+font-style: italic;
+}
+
+
+.sidebar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 80px;
+    height: 100vh;
+    background-color: rgb(36, 33, 33);
+    display: flex;
+    flex-direction: column;
+    padding-block: 40px;
+}
+
+.sidebar a{
+    color: white;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.sidebar a:hover,
+.sidebar a:focus-visible{
+    color: black;
+    background-color: lightgrey;
+}
+.sidebar a:active{
+    color: blue;
+}
+
+.sidebar i{
+    padding-block-end: 15px;
+    font-size: 1.5rem;
+}
+
+.sidebar img{
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+    mix-blend-mode: luminosity;
+    
+    background-color: rgb(90, 89, 89);
+}
+.hero{
+    margin-inline: 10rem 5rem;
+    padding: 40;
+}
+
+.hero img{
+    width: 100%;
+    height: auto;
+    margin-inline-start: 1rem;
+    padding: 0;
+    mix-blend-mode: luminosity;
+}
+.hero-container{
+    text-align: center;
+    font-size:1.2rem ;
+}
+.line{
+    width: 10rem;
+    height: 1px;
+    background-color: white;
+    margin-block-end: 1rem
+    ;
+}
+
+.bar{
+    width: 100%;
+    height: 40px;
+    background-color: white;
+}
+
+.fill-one, 
+.fill-two,
+.fill-three{
+    height: 100%;
+    width: 90%;
+    color: black;
+    background-color: lightgrey;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+ .fill-two{
+    width: 50%;
+ }
+
+ .fill-three{
+    width: 65%;
+ }
+
+ .stats{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    background-color: white;
+    color: black;
+    margin-block-start: 1rem;
+    padding: 1.5rem 1rem;
+    gap: 20px;
+ }
+
+ .btn{
+    margin-block-start: 20px;
+    padding: 10px 40px;
+    font-style: italic;
+ }
+
+ .section{
+    margin-block-start: 40px;
+ }
+ .price-section{
+    display: flex;
+    justify-content:space-evenly ;
+    text-align: center;
+    gap: 50px;
+    background-color: rgb(224, 219, 219);
+    color: black;
+    
+ }
+
+
+
+ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+li{
+    padding-block: 5px;
+}
+
+.btn-sign-up{
+    margin-block-end:15px;
+    margin-block-start: 0;
+    background-color: lightgrey;
+    padding: 10px;
+    font-size: 0.8rem;
+    font-style: italic;
+    border: none;
+
+}
+
+.price-detail h4{
+    font-size: 1.2rem;
+}
+
+h2{
+    font-size: 2rem;
+    font-weight: 300;
+}
+
+h1{
+    font-size: 3rem;
+    
+}
+
+.reputation-info img{
+    width: 70px;
+    height: 70px;
+    border-radius: 100%;
+    mix-blend-mode: normal;
+}
+
+.reputation-flex{
+    display: flex;
+    gap: 20px;
+    margin: 0;
+
+}
+
+.reputation-info{
+    display: flex;
+    gap: 20px;
+    margin: 0.5rem;
+}
+
+.img-flex img{
+    display: block;
+    margin-block-end: 5px;
+    mix-blend-mode: normal;
+}
+
+.img-flex{
+    display: flex;
+    gap: 5px;   
+}
+
+.img-1{
+    max-inline-size: 100%;
+    height: auto;aspect-ratio: 16/9;
+    object-fit: cover;
+}
+
+.img-2{
+    max-inline-size: 100%;
+    height: auto;aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+.img-3{
+    max-inline-size: 100%;
+    height: auto;aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+.img-4{
+    max-inline-size: 100%;
+    height: auto;aspect-ratio: 16/12;
+    object-fit: cover;
+}
+
+
+.img-5{
+    max-inline-size: 100%;
+    height: auto;aspect-ratio: 16/12;
+    object-fit: cover;
+}
+
+
+.img-6{
+    max-inline-size: 100%;
+    height: auto;aspect-ratio: 16/10;
+    object-fit: cover;
+}
+
+
+.img-7{
+    max-inline-size: 100%;
+    height: auto;aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+input{
+    width: 100%;
+    margin-block: 5px;
+    padding-block: 10px;
+    font-style: italic;
+}
+
+.contact-icon i{
+    display: block;
+    margin-block: 15px;
+}
+
+.contact-flex{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    
+}
+
+.contact-info{
+    font-size: 1.5rem;
+}
+
+.top-link{
+    color: white;
+    font-size: 1rem;
+}
+
+footer{
+    margin-block-start: 100px;
+}
+
+footer p{
+    font-size: 1.5rem;
+}
+footer i{
+    background-color: rgb(155, 154, 154);
+    padding-inline: 2px;
+    margin-inline: 1px;
+}
+
+@media (max-width: 768px) {
+    .sidebar{
+        position: static;
+        top: 0;
+        left: 0;
+        height: auto;
+        flex-direction: row;
+        align-items: center;
+        background-color: black;
+        justify-content: space-evenly;
+    }
+
+    .sidebar i{
+        display: none;
+    }
+
+    .sidebar img{
+        background-color: black;
+    }
+    .hero{
+        margin-inline: 2rem;
+    } 
+
+    .stats,
+    .price-section,
+    .img-flex{
+        flex-direction: column;
+    }
+}
